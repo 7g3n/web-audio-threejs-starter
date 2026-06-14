@@ -1,7 +1,6 @@
 # Web Audio + Three.js Starter
 
-A minimal, production-ready React starter for turning a local audio file into
-audio-reactive 3D visuals with the Web Audio API, Three.js, and React Three Fiber.
+A minimal React starter for turning a local audio file into audio-reactive 3D visuals with the Web Audio API, Three.js, and React Three Fiber.
 
 [Live demo](https://7g3n.github.io/web-audio-threejs-starter/) |
 [Related full visualizer](https://github.com/7g3n/phase-viz) |

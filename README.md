@@ -21,7 +21,7 @@ audio-reactive 3D visuals with the Web Audio API, Three.js, and React Three Fibe
 
 ## Quick Start
 
-Requires Node.js 22.12 or newer.
+Requires Node.js 22.13 or newer.
 
 ```bash
 git clone https://github.com/7g3n/web-audio-threejs-starter.git
